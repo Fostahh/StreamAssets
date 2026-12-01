@@ -35,5 +35,4 @@ This repository only hosts assets; pull requests are not accepted.
 
 - TikTok: [@fostah.h](https://www.tiktok.com/@fostah.h)
 - Saweria: [saweria.co/fostahh](https://saweria.co/fostahh)
-
-<!-- Tambahkan link channel YouTube kamu di sini -->
+- Youtube: [@fostah.h](https://www.youtube.com/@fostah.h)
